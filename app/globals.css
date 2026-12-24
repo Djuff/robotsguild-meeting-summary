@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light;
+  --ui-page: #f5f6f8;
+  --ui-surface: #ffffff;
+  --ui-ink: #172438;
+  --ui-muted: #546477;
+  --ui-border: #dce2ea;
+  --ui-action: #344fc5;
+  --ui-action-hover: #293fa8;
+  --ui-action-contrast: #ffffff;
+  --ui-success-ink: #176444;
+  --ui-danger-ink: #9c302a;
+  --ui-danger-surface: #fff4f1;
+  --ui-shadow: 0 16px 48px rgb(23 36 56 / 6%);
+  --ui-panel-radius: 18px;
+  --ui-panel-gap: 24px;
+  --ui-focus: #6277e3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--ui-page);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--ui-page);
+  color: var(--ui-ink);
+  font-family:
+    Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+::selection {
+  background: rgb(52 79 197 / 18%);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ui-focus);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

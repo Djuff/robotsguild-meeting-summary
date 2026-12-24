@@ -1,0 +1,25 @@
+# Spec Kit work items
+specs/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Dependencies and logs
+node_modules/
+*.log
+npm-debug.log*
+
+# Local secrets
+.env*
+!.env.example
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.tmp
+*.swp
